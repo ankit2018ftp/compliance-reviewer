@@ -7,7 +7,9 @@ import {
 } from "recharts";
 import "./App.css";
 
-const API = "http://localhost:3001/api";
+// const API = "http://localhost:3001/api";
+const API = "https://compliance-reviewer-sable.vercel.app/api";
+
 
 const SEVERITY_CONFIG = {
   CRITICAL: { color: "#ff2d55", bg: "#2d0a12", label: "CRITICAL", icon: "⛔" },

@@ -1,0 +1,12 @@
+{
+  "name": "compliance-reviewer",
+  "version": "1.0.0",
+  "description": "AI-Powered Back Office Compliance Document Reviewer",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "start:backend": "cd backend && node server.js",
+    "start:frontend": "cd frontend && npm start",
+    "dev": "npm run start:backend & npm run start:frontend"
+  },
+  "devDependencies": {}
+}
